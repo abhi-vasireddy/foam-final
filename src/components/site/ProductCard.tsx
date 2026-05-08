@@ -45,7 +45,7 @@ export function ProductCard({ product, onCustomize, index }: { product: Product;
         </div>
         <div className="text-right">
           <div className="text-[10px] uppercase tracking-wider text-muted-foreground">From</div>
-          <div className="font-display text-lg">{product.startingPrice ? `$${product.startingPrice}` : "POA"}</div>
+          <div className="font-display text-lg">{product.startingPrice ? `₹${product.startingPrice}` : "POA"}</div>
         </div>
       </div>
       <p className="text-sm text-muted-foreground mt-2 leading-relaxed line-clamp-2">{product.description}</p>

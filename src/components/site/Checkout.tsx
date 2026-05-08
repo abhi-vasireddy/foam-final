@@ -63,12 +63,12 @@ export function Checkout({ open, onClose }: { open: boolean; onClose: () => void
                       {items.map(i => (
                         <div key={i.uid} className="flex justify-between glass rounded-xl p-3 text-sm">
                           <span>{i.product.name} × {i.quantity}</span>
-                          <span className="font-display">${(i.unitPrice * i.quantity).toFixed(2)}</span>
+                          <span className="font-display">₹{(i.unitPrice * i.quantity).toFixed(2)}</span>
                         </div>
                       ))}
                       <div className="flex justify-between pt-3 border-t border-white/10">
                         <span className="text-muted-foreground">Total</span>
-                        <span className="font-display text-2xl">${subtotal().toFixed(2)}</span>
+                        <span className="font-display text-2xl">₹{subtotal().toFixed(2)}</span>
                       </div>
                     </div>
                   )}

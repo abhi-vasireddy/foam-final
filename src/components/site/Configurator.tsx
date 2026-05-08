@@ -20,7 +20,7 @@ export function Configurator({ product, onClose }: { product: Product | null; on
   }, [product]);
 
   if (!product) return null;
-  const unitPrice = (product.startingPrice || 50) + density * 0.4 + thickness * 0.15;
+  const unitPrice = (product.startingPrice || 4000) + (density * 30) + (thickness * 10);
   const total = unitPrice * qty;
   const selected = COLORS.find((c) => c.name === color);
 
@@ -107,7 +107,7 @@ export function Configurator({ product, onClose }: { product: Product | null; on
               <div className="pt-4 border-t border-white/10 flex items-end justify-between">
                 <div>
                   <div className="text-[10px] uppercase tracking-wider text-muted-foreground">Total</div>
-                  <div className="font-display text-3xl">${total.toFixed(2)}</div>
+                  <div className="font-display text-3xl">₹{total.toFixed(2)}</div>
                 </div>
                 <button
                   onClick={() => {

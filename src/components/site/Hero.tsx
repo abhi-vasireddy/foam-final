@@ -99,9 +99,6 @@ export function Hero() {
           <a href="#sample" className="rounded-full glass hover:bg-white/10 transition-colors px-7 py-3.5 text-sm font-medium">
             Order Sample
           </a>
-          <a href="#products" className="rounded-full px-7 py-3.5 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-            Explore Products →
-          </a>
         </motion.div>
       </motion.div>
 

@@ -57,7 +57,7 @@ export function Cart() {
                           <span className="w-6 text-center">{i.quantity}</span>
                           <button onClick={() => update(i.uid, i.quantity + 1)} className="size-7 grid place-items-center">+</button>
                         </div>
-                        <div className="font-display">${(i.unitPrice * i.quantity).toFixed(2)}</div>
+                        <div className="font-display">₹{(i.unitPrice * i.quantity).toFixed(2)}</div>
                       </div>
                     </div>
                   </motion.div>
@@ -67,7 +67,7 @@ export function Cart() {
             <div className="p-6 border-t border-white/10 space-y-4">
               <div className="flex justify-between text-sm">
                 <span className="text-muted-foreground">Subtotal</span>
-                <span className="font-display text-xl">${subtotal().toFixed(2)}</span>
+                <span className="font-display text-xl">₹{subtotal().toFixed(2)}</span>
               </div>
               <button
                 disabled={items.length === 0}
