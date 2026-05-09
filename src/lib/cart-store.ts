@@ -29,7 +29,13 @@ export const useCart = create<CartState>((set, get) => ({
   open: false,
   setOpen: (v) => set({ open: v }),
   add: (item) => set((s) => ({
-    items: [...s.items, { ...item, uid: crypto.randomUUID() }],
+    // Use a fallback for crypto.randomUUID()
+    items: [...s.items, { 
+      ...item, 
+      uid: typeof crypto !== 'undefined' && crypto.randomUUID 
+        ? crypto.randomUUID() 
+        : Math.random().toString(36).substring(2, 11) 
+    }],
     open: true,
   })),
   remove: (uid) => set((s) => ({ items: s.items.filter((i) => i.uid !== uid) })),
